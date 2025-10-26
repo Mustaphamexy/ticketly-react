@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+
+
+body {
+  font-family: "figtree", sans-serif;
+  min-height: 100vh;
+}
+
+
+@theme {
+
+  --breakpoint-container: 1440px;
+  --color-status-open: #10B981;
+  --color-status-progress: #F59E0B;
+  --color-status-closed: #6B7280;
+  --color-background: #080D19;
+  --color-primary-50:  #E6F0FB;
+  --color-primary-100: #C2DCF7;
+  --color-primary-200: #9DC7F2;
+  --color-primary-300: #78B1ED;
+  --color-primary-400: #529AE8;
+  --color-primary-500: #0A66C2; 
+  --color-primary-600: #095BAF;
+  --color-primary-700: #084F9C;
+  --color-primary-800: #074389;
+  --color-primary-900: #063876;
+
+  --font-display: "Inter", system-ui, sans-serif;
+
+}
